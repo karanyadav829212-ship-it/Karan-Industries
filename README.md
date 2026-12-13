@@ -1,1 +1,24 @@
-# Karan-Industries
+
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karan Networks | Growthify, Jan Sevak, AUREX | Empowering Growth, Everywhere</title>
+<meta name="description" content="Karan Networks is an international umbrella brand founded by Karan Yadav. Under it run Growthify (creator promotion and growth advice), Jan Sevak (a free non-profit WhatsApp chatbot about Jharkhand government schemes) and AUREX (online registration work and micro-tasks), with more brands in different fields on the way.">
+<meta name="keywords" content="Karan Networks, Karan Empires, Karan Yadav, Gopinath Pal, Growthify, Jan Sevak, AUREX, umbrella brand, creator growth, YouTube growth, Instagram growth, social media promotion, influencer promotion, Telegram bot, WhatsApp chatbot, Jharkhand government schemes, sarkari yojana, micro tasks, refer and earn, work from home, online work, India">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Karan Yadav">
+<meta name="application-name" content="Karan Networks">
+<meta property="og:locale" content="en_IN">
+<meta name="theme-color" content="#0b0a08">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Karan Networks">
+<meta property="og:title" content="Karan Networks | Empowering Growth, Everywhere">
+<meta property="og:description" content="An umbrella brand with many businesses under one name: Growthify, Jan Sevak and AUREX, with more on the way.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Karan Networks | Empowering Growth, Everywhere">
+<meta name="twitter:description" content="Growthify, Jan Sevak, AUREX and more, under one network.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Karan Networks","alternateName":["Karan Empires","KaranNetworks"],"slogan":"Empowering Growth, Everywhere","description":"Karan Networks is an international umbrella brand founded by Karan Yadav. Under it run Growthify (creator promotion and growth advice), Jan Sevak (a free non-profit WhatsApp chatbot about Jharkhand government schemes) and AUREX (online registration work and micro-tasks), with more brands in different fields on the way.","founder":[{"@type":"Person","name":"Karan Yadav","jobTitle":"Founder and CEO"},{"@type":"Person","name":"Gopinath Pal","jobTitle":"Co-Founder"}],"subOrganization":[{"@type":"Organization","name":"Growthify","description":"Telegram bot offering community-based promotion and growth advice for content creators."},{"@type":"Organization","name":"Jan Sevak","description":"Free non-profit WhatsApp chatbot that tells the people of Jharkhand about government schemes."},{"@type":"Organization","name":"AUREX","description":"Online platform for registration work, micro-tasks and refer-and-earn tasks."}],"areaServed":["India","United States","Bangladesh","Nepal","Pakistan","South Africa","Sri Lanka"],"knowsAbout":["Creator growth","Social media promotion","Government scheme information","Online micro-tasks"],"sameAs":["https://www.instagram.com/kxr_rnn/","https://www.linkedin.com/in/karan-networks-b3b005343","https://x.com/Karan_networks","https://youtube.com/@karan_networks"],"email":"karanyadav.829212@gmail.com"},{"@type":"WebSite","name":"Karan Networks","alternateName":"Karan Empires","description":"Karan Networks is an international umbrella brand founded by Karan Yadav. Under it run Growthify (creator promotion and growth advice), Jan Sevak (a free non-profit WhatsApp chatbot about Jharkhand government schemes) and AUREX (online registration work and micro-tasks), with more brands in different fields on the way."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Karan Networks?","acceptedAnswer":{"@type":"Answer","text":"An umbrella brand with three ventures: Growthify for creators, Jan Sevak for government scheme information, and AUREX for online work."}},{"@type":"Question","name":"Who founded Karan Networks?","acceptedAnswer":{"@type":"Answer","text":"Karan Networks was founded by Karan Yadav, who is Founder and CEO. Gopinath Pal is Co-Founder."}},{"@type":"Question","name":"What services does Karan Networks provide?","acceptedAnswer":{"@type":"Answer","text":"Community promotion and growth advice for creators (Growthify), free information on Jharkhand government schemes (Jan Sevak), and online registration work and micro-tasks (AUREX)."}},{"@type":"Question","name":"Where has Karan Networks worked?","acceptedAnswer":{"@type":"Answer","text":"We have served clients in Assam, Bihar, Delhi, Gujarat, Jharkhand, Odisha, Tamil Nadu, Telangana and Uttar Pradesh in India, and in America, Bangladesh, Nepal, Pakistan, South Africa and Sri Lanka."}}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.co
